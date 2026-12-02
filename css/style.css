@@ -1574,7 +1574,7 @@ h3 {
 
 .payment-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(212px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(240px, 360px));
     gap: 12px;
     list-style: none;
 }
@@ -1584,8 +1584,8 @@ h3 {
     position: relative;
     display: flex;
     align-items: center;
-    gap: 14px;
-    padding: 15px 18px;
+    gap: 16px;
+    padding: 18px 22px;
     border: 1px solid var(--line);
     border-radius: 16px;
     background: linear-gradient(180deg, rgba(18, 28, 40, 0.6), rgba(12, 20, 30, 0.6));
@@ -1605,18 +1605,13 @@ h3 {
         0 18px 40px -32px color-mix(in srgb, var(--brand) 80%, transparent);
 }
 
-.payment-mark {
-    display: grid;
-    place-items: center;
+.payment-logo {
+    display: block;
     flex: none;
-    width: 42px;
-    height: 42px;
-    border-radius: 12px;
-    background: color-mix(in srgb, var(--brand) 18%, transparent);
-    color: var(--brand);
-    font-size: 13px;
-    font-weight: 800;
-    letter-spacing: 0.02em;
+    width: 54px;
+    height: 54px;
+    object-fit: contain;
+    filter: drop-shadow(0 8px 18px rgba(0, 124, 255, 0.35));
 }
 
 .payment-body {
