@@ -1247,6 +1247,224 @@ h3 {
 }
 
 /* --------------------------------------------------------------------------
+   Robux delivery picker
+   -------------------------------------------------------------------------- */
+
+.robux-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 22px;
+    padding: 9px 18px 9px 12px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.02);
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: color 400ms ease, border-color 400ms ease, background 400ms ease,
+        transform 400ms ease;
+}
+
+.robux-back svg {
+    width: 15px;
+    height: 15px;
+}
+
+.robux-back:hover,
+.robux-back:focus-visible {
+    border-color: rgba(56, 189, 248, 0.5);
+    background: var(--accent-soft);
+    color: var(--accent-ink);
+    transform: translateX(-3px);
+}
+
+.robux-back:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.robux-choices {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 4px;
+}
+
+.robux-choice {
+    --c1: #7dd3fc;
+    --c2: #38bdf8;
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 18px;
+    padding: 26px 24px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.09) 0%, rgba(255, 255, 255, 0) 24%),
+        radial-gradient(140% 100% at 50% 0%, rgba(56, 189, 248, 0.07), transparent 55%),
+        linear-gradient(180deg, rgba(18, 28, 40, 0.45), rgba(12, 20, 30, 0.45));
+    color: var(--text);
+    text-align: left;
+    cursor: pointer;
+    box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.1),
+        inset 0 1px 0 rgba(255, 255, 255, 0.5),
+        inset 0 -1px 0 rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    animation: rateIn 0.5s ease-out calc(var(--i, 0) * 60ms + 80ms) backwards;
+    transition: transform 500ms ease, border-color 500ms ease, box-shadow 500ms ease;
+}
+
+.robux-choice[data-robux-mode="gifting"] {
+    --c1: #fcd34d;
+    --c2: #f59e0b;
+}
+
+.robux-choice::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: radial-gradient(120% 140% at 0% 0%, color-mix(in srgb, var(--c2) 22%, transparent), transparent 62%);
+    opacity: 0;
+    transition: opacity 500ms ease;
+}
+
+.robux-choice:hover,
+.robux-choice:focus-visible {
+    transform: translateY(-4px);
+    border-color: color-mix(in srgb, var(--c2) 55%, transparent);
+    box-shadow: var(--shadow-md), 0 0 36px -12px color-mix(in srgb, var(--c2) 70%, transparent);
+}
+
+.robux-choice:hover::after,
+.robux-choice:focus-visible::after {
+    opacity: 1;
+}
+
+.robux-choice:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.robux-choice-icon {
+    display: grid;
+    place-items: center;
+    width: 54px;
+    height: 54px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, var(--c1), var(--c2));
+    color: var(--ink-on-accent);
+    box-shadow: 0 10px 24px -12px color-mix(in srgb, var(--c2) 80%, transparent);
+    transition: transform 500ms ease;
+}
+
+.robux-choice-icon svg {
+    width: 26px;
+    height: 26px;
+}
+
+.robux-choice:hover .robux-choice-icon {
+    transform: scale(1.06) rotate(-3deg);
+}
+
+.robux-choice-body {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.robux-choice-kicker {
+    color: var(--muted);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.robux-choice-title {
+    font-size: clamp(19px, 1.7vw, 23px);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.robux-choice-desc {
+    color: var(--muted);
+    font-size: 12.5px;
+    line-height: 1.5;
+}
+
+.robux-choice-arrow {
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: var(--muted);
+    transition: transform 500ms ease, color 500ms ease, border-color 500ms ease,
+        background 500ms ease;
+}
+
+.robux-choice-arrow svg {
+    width: 16px;
+    height: 16px;
+}
+
+.robux-choice:hover .robux-choice-arrow,
+.robux-choice:focus-visible .robux-choice-arrow {
+    border-color: transparent;
+    background: color-mix(in srgb, var(--c2) 22%, transparent);
+    color: var(--c1);
+    transform: translateX(3px);
+}
+
+/* Only one panel is ever on screen: the chooser or a single rate list. */
+.robux-chooser[hidden],
+.robux-view[hidden],
+.robux-back[hidden] {
+    display: none !important;
+}
+
+.robux-view.is-entering,
+.robux-chooser.is-entering {
+    animation: robuxSwapIn 340ms cubic-bezier(0.22, 0.8, 0.28, 1) both;
+}
+
+.robux-view.is-leaving,
+.robux-chooser.is-leaving {
+    animation: robuxSwapOut 180ms ease-in both;
+}
+
+@keyframes robuxSwapIn {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes robuxSwapOut {
+    to {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+}
+
+/* --------------------------------------------------------------------------
    Marquee
    -------------------------------------------------------------------------- */
 
@@ -1504,6 +1722,27 @@ a.contact-value:hover {
 
     .rate-card-price {
         font-size: 12px;
+    }
+
+    .robux-choices {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .robux-choice {
+        gap: 14px;
+        padding: 20px 18px;
+    }
+
+    .robux-choice-icon {
+        width: 46px;
+        height: 46px;
+        border-radius: 14px;
+    }
+
+    .robux-choice-icon svg {
+        width: 22px;
+        height: 22px;
     }
 
     .contact-grid {

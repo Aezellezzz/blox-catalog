@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#070b12">
     <meta name="description" content="Aezelle's Shop - Blox Fruits items, races, swords and Robux at fair prices, delivered fast.">
     <title>Aezelle's Shop - Blox Fruits Items &amp; Robux</title>
-    <link rel="stylesheet" href="css/style.css?v=65">
+    <link rel="stylesheet" href="css/style.css?v=66">
 </head>
 <body>
 
@@ -338,9 +338,55 @@
 
         <!-- ROBUX -->
         <section id="robux" class="page robux-page">
+            <button class="robux-back" type="button" data-robux-back hidden>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg>
+                <span>Back</span>
+            </button>
+
+            <!-- DELIVERY CHOICE -->
+            <div class="robux-chooser" id="robuxChooser">
+                <div class="section-heading robux-heading">
+                    <span class="eyebrow">ROBUX</span>
+                    <h1>Robux <span>Rates</span></h1>
+                    <p>Pick how you want your Robux delivered. Prices are in PHP.</p>
+                </div>
+
+                <div class="robux-choices">
+                    <button class="robux-choice" type="button" data-robux-mode="plus" style="--i: 0">
+                        <span class="robux-choice-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.2 8.2 5 17h14l1.8-8.8-4.4 2.3L12 5.4 7.6 10.5 3.2 8.2Z"/><path d="M6.5 20h11"/></svg>
+                        </span>
+                        <span class="robux-choice-body">
+                            <span class="robux-choice-kicker">Rate list</span>
+                            <span class="robux-choice-title">Via Plus</span>
+                            <span class="robux-choice-desc">Roblox Plus members only. Sent straight to your account.</span>
+                        </span>
+                        <span class="robux-choice-arrow" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>
+                        </span>
+                    </button>
+
+                    <button class="robux-choice" type="button" data-robux-mode="gifting" style="--i: 1">
+                        <span class="robux-choice-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.4" y="7.4" width="19.2" height="11.2" rx="3.2"/><path d="M7.4 12.4v2.2M6.3 13.5h2.2"/><circle cx="16.4" cy="13.4" r="1"/><circle cx="18.6" cy="11.2" r="1"/></svg>
+                        </span>
+                        <span class="robux-choice-body">
+                            <span class="robux-choice-kicker">Rate list</span>
+                            <span class="robux-choice-title">Via Game Gifting</span>
+                            <span class="robux-choice-desc">Gamepass or game gifting. No Roblox Plus needed.</span>
+                        </span>
+                        <span class="robux-choice-arrow" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>
+                        </span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- VIA PLUS -->
+            <div class="robux-view" id="robuxViewPlus" data-robux-view="plus" hidden>
             <div class="section-heading robux-heading">
                 <span class="eyebrow">RATE NG ROBUX VIA PLUS</span>
-                <h1>Robux <span>Rates</span></h1>
+                <h1>Robux via <span>Plus</span></h1>
                 <p>Choose your amount below. Price is in PHP, and every order is delivered fast.</p>
             </div>
 
@@ -431,7 +477,101 @@
 
             </div>
 
-            <p class="robux-note">Thank you for trusting Aezelle's Shop! Rates via Roblox Plus.</p>
+                <p class="robux-note">Thank you for trusting Aezelle's Shop! Rates via Roblox Plus.</p>
+            </div>
+
+            <!-- VIA GAME GIFTING -->
+            <div class="robux-view" id="robuxViewGifting" data-robux-view="gifting" hidden>
+                <div class="section-heading robux-heading">
+                    <span class="eyebrow">RATE NG ROBUX VIA GAME GIFTING</span>
+                    <h1>Robux via <span>Game Gifting</span></h1>
+                    <p>Gamepass or game gifting. Pick your amount below — price is in PHP.</p>
+                </div>
+
+                <div class="rate-grid">
+                    <button class="rate-card" type="button" data-page="contacts" style="--i: 0" aria-label="Buy 100 Robux via game gifting for 50 pesos">
+                        <span class="rate-gem" aria-hidden="true">
+                            <img src="assets/img/robux-logo.svg" alt="" class="rate-gem-img">
+                        </span>
+                        <span class="rate-card-amount">100 Robux</span>
+                        <span class="rate-card-price">&#8369;50</span>
+                    </button>
+
+                    <button class="rate-card" type="button" data-page="contacts" style="--i: 1" aria-label="Buy 200 Robux via game gifting for 100 pesos">
+                        <span class="rate-gem" aria-hidden="true">
+                            <img src="assets/img/robux-logo.svg" alt="" class="rate-gem-img">
+                        </span>
+                        <span class="rate-card-amount">200 Robux</span>
+                        <span class="rate-card-price">&#8369;100</span>
+                    </button>
+
+                    <button class="rate-card" type="button" data-page="contacts" style="--i: 2" aria-label="Buy 300 Robux via game gifting for 150 pesos">
+                        <span class="rate-gem" aria-hidden="true">
+                            <img src="assets/img/robux-logo.svg" alt="" class="rate-gem-img">
+                        </span>
+                        <span class="rate-card-amount">300 Robux</span>
+                        <span class="rate-card-price">&#8369;150</span>
+                    </button>
+
+                    <button class="rate-card" type="button" data-page="contacts" style="--i: 3" aria-label="Buy 400 Robux via game gifting for 200 pesos">
+                        <span class="rate-gem" aria-hidden="true">
+                            <img src="assets/img/robux-logo.svg" alt="" class="rate-gem-img">
+                        </span>
+                        <span class="rate-card-amount">400 Robux</span>
+                        <span class="rate-card-price">&#8369;200</span>
+                    </button>
+
+                    <button class="rate-card" type="button" data-page="contacts" style="--i: 4" aria-label="Buy 500 Robux via game gifting for 250 pesos">
+                        <span class="rate-gem" aria-hidden="true">
+                            <img src="assets/img/robux-logo.svg" alt="" class="rate-gem-img">
+                        </span>
+                        <span class="rate-card-amount">500 Robux</span>
+                        <span class="rate-card-price">&#8369;250</span>
+                    </button>
+
+                    <button class="rate-card" type="button" data-page="contacts" style="--i: 5" aria-label="Buy 600 Robux via game gifting for 300 pesos">
+                        <span class="rate-gem" aria-hidden="true">
+                            <img src="assets/img/robux-logo.svg" alt="" class="rate-gem-img">
+                        </span>
+                        <span class="rate-card-amount">600 Robux</span>
+                        <span class="rate-card-price">&#8369;300</span>
+                    </button>
+
+                    <button class="rate-card" type="button" data-page="contacts" style="--i: 6" aria-label="Buy 700 Robux via game gifting for 350 pesos">
+                        <span class="rate-gem" aria-hidden="true">
+                            <img src="assets/img/robux-logo.svg" alt="" class="rate-gem-img">
+                        </span>
+                        <span class="rate-card-amount">700 Robux</span>
+                        <span class="rate-card-price">&#8369;350</span>
+                    </button>
+
+                    <button class="rate-card" type="button" data-page="contacts" style="--i: 7" aria-label="Buy 800 Robux via game gifting for 400 pesos">
+                        <span class="rate-gem" aria-hidden="true">
+                            <img src="assets/img/robux-logo.svg" alt="" class="rate-gem-img">
+                        </span>
+                        <span class="rate-card-amount">800 Robux</span>
+                        <span class="rate-card-price">&#8369;400</span>
+                    </button>
+
+                    <button class="rate-card" type="button" data-page="contacts" style="--i: 8" aria-label="Buy 900 Robux via game gifting for 450 pesos">
+                        <span class="rate-gem" aria-hidden="true">
+                            <img src="assets/img/robux-logo.svg" alt="" class="rate-gem-img">
+                        </span>
+                        <span class="rate-card-amount">900 Robux</span>
+                        <span class="rate-card-price">&#8369;450</span>
+                    </button>
+
+                    <button class="rate-card" type="button" data-page="contacts" style="--i: 9" aria-label="Buy 1000 Robux via game gifting for 500 pesos">
+                        <span class="rate-gem" aria-hidden="true">
+                            <img src="assets/img/robux-logo.svg" alt="" class="rate-gem-img">
+                        </span>
+                        <span class="rate-card-amount">1000 Robux</span>
+                        <span class="rate-card-price">&#8369;500</span>
+                    </button>
+                </div>
+
+                <p class="robux-note">Thank you for trusting Aezelle's Shop! Rates via game gifting and gamepass.</p>
+            </div>
         </section>
 
         <!-- CONTACTS -->
@@ -489,6 +629,7 @@
     <!-- JAVASCRIPT -->
     <script src="js/navigation.js?v=4"></script>
     <script src="js/script.js?v=12"></script>
+    <script src="js/robux.js?v=1"></script>
     <script src="js/hover.js?v=4"></script>
     <script src="js/reveal.js?v=4"></script>
 </body>
