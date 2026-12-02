@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#070b12">
+    <meta name="description" content="Aezelle's Shop - Blox Fruits items, races, swords and Robux at fair prices, delivered fast.">
+    <title>Aezelle's Shop - Blox Fruits Items &amp; Robux</title>
+    <link rel="stylesheet" href="css/style.css?v=65">
+</head>
+<body>
+
+    <!-- AMBIENT BACKDROP -->
+    <div class="backdrop" aria-hidden="true">
+        <span class="blob blob-a"></span>
+        <span class="blob blob-b"></span>
+        <span class="blob blob-c"></span>
+        <span class="ring ring-a"></span>
+        <span class="ring ring-b"></span>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="#" class="logo" data-page="home">Aezelle's <span>Shop</span></a>
+
+        <div class="currency-picker">
+            <select id="currencySelect" class="currency-select" aria-label="Currency">
+                <option value="PHP" selected>₱ PHP</option>
+                <option value="USD">$ USD</option>
+                <option value="VND">₫ VND</option>
+            </select>
+        </div>
+
+        <nav>
+            <a href="#" class="nav-link active" data-page="home">
+                <span class="nav-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3.5l9 7"/><path d="M5 9.8V21h14V9.8"/><path d="M9.5 21v-6.5h5V21"/></svg>
+                </span>
+                <span class="nav-title">Home</span>
+            </a>
+            <a href="#" class="nav-link" data-page="items">
+                <span class="nav-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7.5" height="7.5" rx="1.6"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.6"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.6"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.6"/></svg>
+                </span>
+                <span class="nav-title">Items</span>
+            </a>
+            <a href="#" class="nav-link" data-page="robux">
+                <span class="nav-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3h11L21 9l-9 12L3 9l3.5-6Z"/><path d="M3 9h18"/></svg>
+                </span>
+                <span class="nav-title">Robux</span>
+            </a>
+            <a href="#" class="nav-link" data-page="contacts">
+                <span class="nav-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.5-4.9A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+                </span>
+                <span class="nav-title">Contacts</span>
+            </a>
+        </nav>
+    </header>
+
+    <!-- GLOBAL TICKER -->
+    <div class="rate-marquee site-marquee" aria-hidden="true">
+        <div class="rate-marquee-track">
+            <div class="rate-marquee-group">
+                <span>FAST DELIVERY</span><span class="rate-dot">&bull;</span>
+                <span>TRUSTED SELLER</span><span class="rate-dot">&bull;</span>
+                <span>BEST RATES</span><span class="rate-dot">&bull;</span>
+                <span>VIA PLUS</span><span class="rate-dot">&bull;</span>
+            </div>
+            <div class="rate-marquee-group">
+                <span>FAST DELIVERY</span><span class="rate-dot">&bull;</span>
+                <span>TRUSTED SELLER</span><span class="rate-dot">&bull;</span>
+                <span>BEST RATES</span><span class="rate-dot">&bull;</span>
+                <span>VIA PLUS</span><span class="rate-dot">&bull;</span>
+            </div>
+            <div class="rate-marquee-group">
+                <span>FAST DELIVERY</span><span class="rate-dot">&bull;</span>
+                <span>TRUSTED SELLER</span><span class="rate-dot">&bull;</span>
+                <span>BEST RATES</span><span class="rate-dot">&bull;</span>
+                <span>VIA PLUS</span><span class="rate-dot">&bull;</span>
+            </div>
+            <div class="rate-marquee-group">
+                <span>FAST DELIVERY</span><span class="rate-dot">&bull;</span>
+                <span>TRUSTED SELLER</span><span class="rate-dot">&bull;</span>
+                <span>BEST RATES</span><span class="rate-dot">&bull;</span>
+                <span>VIA PLUS</span><span class="rate-dot">&bull;</span>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- HOME -->
+        <section id="home" class="page active">
+            <div class="hero">
+                <span class="hero-dots" aria-hidden="true"></span>
+                <span class="hero-tag">Blox Fruits items &amp; Robux</span>
+                <h1>Everything Blox,<br><span>one shop.</span></h1>
+                <p>Fighting styles, races, swords, materials and Robux - delivered fast at fair prices.</p>
+                <div class="hero-actions">
+                    <button class="primary-btn" data-page="items">Browse Items</button>
+                    <button class="ghost-btn" data-page="robux">See Robux Rates</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ITEMS -->
+        <section id="items" class="page">
+            <div class="section-heading">
+                <span class="eyebrow">COLLECTION</span>
+                <h1>Browse Items</h1>
+                <p>Explore the available categories.</p>
+            </div>
+
+            <!-- CATEGORY TABS -->
+            <div class="catalog-switcher">
+                <button class="catalog-tab active" data-gallery="all" data-count="35" data-label="All Items">
+                    <span class="tab-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7.5" height="7.5" rx="1.6"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.6"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.6"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.6"/></svg>
+                    </span>
+                    <span class="tab-title">All</span>
+                </button>
+                <button class="catalog-tab" data-gallery="fighting" data-count="7" data-label="Fighting Styles">
+                    <span class="tab-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.4-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5Z"/></svg>
+                    </span>
+                    <span class="tab-title">Fighting Styles</span>
+                </button>
+                <button class="catalog-tab" data-gallery="materials" data-count="5" data-label="Materials">
+                    <span class="tab-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7.5 4.3 9 5.1"/><path d="M21 8a2 2 0 0 0-1-1.7l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.7l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>
+                    </span>
+                    <span class="tab-title">Materials</span>
+                </button>
+                <button class="catalog-tab" data-gallery="races" data-count="11" data-label="Race V4 Awakening">
+                    <span class="tab-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg>
+                    </span>
+                    <span class="tab-title">Race V4 Awakening</span>
+                </button>
+                <button class="catalog-tab" data-gallery="swords" data-count="10" data-label="Swords">
+                    <span class="tab-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5 8.5 6v7h7V6L12 2.5Z"/><path d="M5.5 13h13"/><path d="M12 13v6.5"/><path d="M9.5 21h5"/></svg>
+                    </span>
+                    <span class="tab-title">Swords</span>
+                </button>
+                <button class="catalog-tab" data-gallery="gun" data-count="2" data-label="Gun">
+                    <span class="tab-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="7"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>
+                    </span>
+                    <span class="tab-title">Gun</span>
+                </button>
+            </div>
+
+            <div class="search-wrap catalog-search">
+                <input type="text" class="search-input" id="catalogSearch" placeholder="Search all items..." aria-label="Search catalog">
+            </div>
+
+            <!-- CATALOG INFORMATION -->
+            <div class="catalog-info">
+                <h2 id="countLabel">All Items</h2>
+                <span><b id="galleryCount">35</b> Entries</span>
+            </div>
+
+            <!-- ALL ITEMS -->
+            <div id="allView" class="gallery-view active">
+                <div class="gallery-grid" data-gallery-grid="all">
+
+                    <!-- Fighting Styles -->
+                    <h3 class="catalog-group">Fighting Styles <span>7 items</span></h3>
+                    <article class="catalog-card" data-category="fighting">
+                        <div class="card-image"><img src="assets/img/Death_Step.webp" alt="Death Step" loading="lazy"></div>
+                        <div class="card-content"><h3>Death Step</h3><span class="price-label">&#8369;50</span></div>
+                    </article>
+                    <article class="catalog-card" data-category="fighting">
+                        <div class="card-image"><img src="assets/img/Electric_Claw.webp" alt="Eclaw" loading="lazy"></div>
+                        <div class="card-content"><h3>Eclaw</h3><span class="price-label">&#8369;50</span></div>
+                    </article>
+                    <article class="catalog-card" data-category="fighting">
+                        <div class="card-image"><img src="assets/img/Dragon_Talon.webp" alt="Dragon Talon V1" loading="lazy"></div>
+                        <div class="card-content"><h3>Dragon Talon V1</h3><span class="price-label">&#8369;70</span></div>
+                    </article>
+                    <article class="catalog-card" data-category="fighting">
+                        <div class="card-image"><img src="assets/img/Superhuman.webp" alt="SuperHuman" loading="lazy"></div>
+                        <div class="card-content"><h3>SuperHuman</h3><span class="price-label">&#8369;50</span></div>
+                    </article>
+                    <article class="catalog-card" data-category="fighting">
+                        <div class="card-image"><img src="assets/img/Sharkman_Karate.webp" alt="Sharkman Karate" loading="lazy"></div>
+                        <div class="card-content"><h3>Sharkman Karate</h3><span class="price-label">&#8369;50</span></div>
+                    </article>
+                    <article class="catalog-card" data-category="fighting">
+                        <div class="card-image"><img src="assets/img/Godhuman.webp" alt="God Human" loading="lazy"></div>
+                        <div class="card-content"><h3>God Human</h3><span class="price-label">&#8369;100 <small class="price-note">(if you don't have materials yet &#8369;70 if you already have materials &#8369;50)</small></span></div>
+                    </article>
+                    <article class="catalog-card" data-category="fighting">
+                        <div class="card-image"><img src="assets/img/Sanguine_Art.webp" alt="Sanguine Art" loading="lazy"></div>
+                        <div class="card-content"><h3>Sanguine Art</h3><span class="price-label">&#8369;300</span></div>
+                    </article>
+
+                    <!-- Materials -->
+                    <h3 class="catalog-group">Materials <span>5 items</span></h3>
+                    <article class="catalog-card" data-category="materials">
+                        <div class="card-image"><img src="assets/img/Fragments.webp" alt="Fragments" loading="lazy"></div>
+                        <div class="card-content"><h3>Fragments</h3><span class="price-label">&#8369;20 <small class="price-note">per 1,000</small></span></div>
+                    </article>
+<article class="catalog-card" data-category="materials">
+                        <div class="card-image"><img src="assets/img/Dojo_Belt_Black.webp" alt="Unlock Belts" loading="lazy"></div>
+                        <div class="card-content"><h3>Unlock Belts</h3><span class="price-label">&#8369;30 <small class="price-note">per 2 Belt</small></span></div>
+                    </article>
+                    <article class="catalog-card" data-category="materials">
+                        <div class="card-image"><img src="assets/img/Dragon_Egg.webp" alt="Dragon Egg" loading="lazy"></div>
+                        <div class="card-content"><h3>Dragon Egg</h3><span class="price-label">&#8369;100 <small class="price-note">Per Egg</small></span></div>
+                    </article>
+                    <article class="catalog-card" data-category="materials">
+                        <div class="card-image"><img src="assets/img/Rip_indra_True_Form_1.webp" alt="Kill Indra" loading="lazy"></div>
+                        <div class="card-content"><h3>Kill Indra</h3><span class="price-label">&#8369;90</span></div>
+                    </article>
+                    <article class="catalog-card" data-category="materials">
+                        <div class="card-image"><img src="assets/img/Mirror_Fractal.webp" alt="Mirror Fractal" loading="lazy"></div>
+                        <div class="card-content"><h3>Mirror Fractal</h3><span class="price-label">&#8369;90</span></div>
+                    </article>
+
+                    <!-- Race V4 Awakening -->
+                    <h3 class="catalog-group">Race V4 Awakening <span>11 items</span></h3>
+                    <article class="catalog-card" data-category="races">
+                        <div class="card-image"><img src="assets/img/Freezing_Hydra_Island.webp" alt="Hydra Freeze" loading="lazy"></div>
+                        <div class="card-content"><h3>Hydra Freeze</h3><span class="price-label">&#8369;200</span></div>
+                    </article>
+                    <article class="catalog-card" data-category="races">
+                        <div class="card-image"><img src="assets/img/Arowe.webp" alt="Get V2 - V3 Race" loading="lazy"></div>
+                        <div class="card-content"><h3>Get V2 - V3 Race</h3><span class="price-label">&#8369;50</span></div>
+                    </article>
+                    <article class="catalog-card" data-category="races">
+                        <div class="card-image"><img src="assets/img/Draco.webp" alt="Get Draco Race V2 - V3" loading="lazy"></div>
+                        <div class="card-content"><h3>Get Draco Race V2 - V3</h3><span class="price-label">&#8369;70</span></div>
+                    </article>
+                    <article class="catalog-card" data-category="races">
+                        <div class="card-image"><img src="assets/img/Cyborg.webp" alt="Get Cyborg Race" loading="lazy"></div>
+                        <div class="card-content"><h3>Get Cyborg Race</h3><span class="price-label">&#8369;120 <small class="price-note">(if you have a fist of darkness it's only 80 Gcash)</small></span></div>
+                    </article>
+                    <article class="catalog-card" data-category="races">
+                        <div class="card-image"><img src="assets/img/Ghoul.webp" alt="Get Ghoul Race" loading="lazy"></div>
+                        <div class="card-content"><h3>Get Ghoul Race</h3><span class="price-label">&#8369;80</span></div>
+                    </article>
+                    <article class="catalog-card" data-category="races">
+                        <div class="card-image"><img src="assets/img/Draco.webp" alt="Get Draco Race" loading="lazy"></div>
+                        <div class="card-content"><h3>Get Draco Race</h3><span class="price-label">&#8369;200</span></div>
+                    </article>
+                    <article class="catalog-card" data-category="races">
+                        <div class="card-image"><img src="assets/img/Physical_Gear.webp" alt="Blue Gear" loading="lazy"></div>
+                        <div class="card-content"><h3>Blue Gear</h3><span class="price-label">&#8369;60</span></div>
+                    </article>
+                    <article class="catalog-card" data-category="races">
+                        <div class="card-image"><img src="assets/img/Race_v4_Full_Version.webp" alt="Per trial" loading="lazy"></div>
+                        <div class="card-content"><h3>Per trial</h3><span class="price-label">&#8369;50</span></div>
+                    </article>
+                    <article class="catalog-card" data-category="races">
+                        <div class="card-image"><img src="assets/img/Ancient_Clock_Inside_Full.webp" alt="Full gear" loading="lazy"></div>
+                        <div class="card-content"><h3>Full gear</h3><span class="price-label">&#8369;150</span></div>
+                    </article>
+                    <article class="catalog-card" data-category="races">
+                        <div class="card-image"><img src="assets/img/DracoTempleV2.webp" alt="Per Trial Draco" loading="lazy"></div>
+                        <div class="card-content"><h3>Per Trial Draco</h3><span class="price-label">&#8369;70</span></div>
+                    </article>
+                    <article class="catalog-card" data-category="races">
+                        <div class="card-image"><img src="assets/img/Primordial_Reign_Base.webp" alt="Full Gear Draco" loading="lazy"></div>
+                        <div class="card-content"><h3>Full Gear Draco</h3><span class="price-label">&#8369;200</span></div>
+                    </article>
+
+                    <!-- Swords -->
+                    <h3 class="catalog-group">Swords <span>10 items</span></h3>
+                    <article class="catalog-card" data-category="swords">
+                        <div class="card-image"><img src="assets/img/per_legendary_sword.webp" alt="Per Legendary Sword" loading="lazy"></div>
+                        <div class="card-content"><h3>Per Legendary Sword</h3><span class="price-label">&#8369;50</span></div>
+                    </article>
+                    <article class="catalog-card" data-category="swords">
+                        <div class="card-image"><img src="assets/img/True_Triple_Katana.webp" alt="True Triple Katana (TTK)" loading="lazy"></div>
+                        <div class="card-content"><h3>True Triple Katana (TTK)</h3><span class="price-label">&#8369;130</span></div>
+                    </article>
+                    <article class="catalog-card" data-category="swords">
+                        <div class="card-image"><img src="assets/img/Tushita.webp" alt="tushita" loading="lazy"></div>
+                        <div class="card-content"><h3>tushita</h3><span class="price-label">&#8369;70 <small class="price-note">[Getting or Quest]</small></span></div>
+                    </article>
+                    <article class="catalog-card" data-category="swords">
+                        <div class="card-image"><img src="assets/img/Yama.webp" alt="Yama" loading="lazy"></div>
+                        <div class="card-content"><h3>Yama</h3><span class="price-label">&#8369;70 <small class="price-note">[Getting or Quest]</small></span></div>
+                    </article>
+                    <article class="catalog-card" data-category="swords">
+                        <div class="card-image"><img src="assets/img/Cursed_Dual_Katana.webp" alt="Cursed dual katana (CDK)" loading="lazy"></div>
+                        <div class="card-content"><h3>Cursed dual katana (CDK)</h3><span class="price-label">&#8369;150 <small class="price-note">[If you don't have Tushita and Yama yet, it's &#8369;110, but if you only have Quest, it's &#8369;80.]</small></span></div>
+                    </article>
+                    <article class="catalog-card" data-category="swords">
+                        <div class="card-image"><img src="assets/img/Fox_Lamp.webp" alt="Fox Lamp" loading="lazy"></div>
+                        <div class="card-content"><h3>Fox Lamp</h3><span class="price-label">&#8369;150</span></div>
+                    </article>
+                    <article class="catalog-card" data-category="swords">
+                        <div class="card-image"><img src="assets/img/Shark_Anchor.webp" alt="Shark Anchor" loading="lazy"></div>
+                        <div class="card-content"><h3>Shark Anchor</h3><span class="price-label">&#8369;160</span></div>
+                    </article>
+                    <article class="catalog-card" data-category="swords">
+                        <div class="card-image"><img src="assets/img/Dark_Dagger.webp" alt="Dark Dagger" loading="lazy"></div>
+                        <div class="card-content"><h3>Dark Dagger</h3><span class="price-label">&#8369;150</span></div>
+                    </article>
+<article class="catalog-card" data-category="swords">
+                        <div class="card-image"><img src="assets/img/Dragonheart.webp" alt="DragonHeart" loading="lazy"></div>
+                        <div class="card-content"><h3>DragonHeart</h3><span class="price-label">&#8369;160</span></div>
+                    </article>
+
+                    <article class="catalog-card" data-category="swords">
+                        <div class="card-image"><img src="assets/img/DB_SlayerSkin.webp" alt="Dark Blade V3" loading="lazy"></div>
+                        <div class="card-content"><h3>Dark Blade V3</h3><span class="price-label">&#8369;300</span></div>
+                    </article>
+
+                    <!-- Gun -->
+                    <h3 class="catalog-group">Gun <span>2 items</span></h3>
+                    <article class="catalog-card" data-category="gun">
+                        <div class="card-image"><img src="assets/img/Skull_Guitar.webp" alt="Skull Guitar (Only Quest)" loading="lazy"></div>
+                        <div class="card-content"><h3>Skull Guitar (Only Quest)</h3><span class="price-label">&#8369;80</span></div>
+                    </article>
+                    <article class="catalog-card" data-category="gun">
+                        <div class="card-image"><img src="assets/img/Dragonstorm.webp" alt="Dragonstorm" loading="lazy"></div>
+                        <div class="card-content"><h3>Dragonstorm</h3><span class="price-label">&#8369;150</span></div>
+                    </article>
+
+                </div>
+                <div class="empty-state" id="emptyState" hidden>
+                    <h3>No items found</h3>
+                    <p>Try a different search term or category.</p>
+                </div>
+                <div class="catalog-actions">
+                    <button class="catalog-action" type="button" data-page="contacts">Chat</button>
+                    <button class="catalog-action primary" type="button" data-page="contacts">Request an Item</button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ROBUX -->
+        <section id="robux" class="page robux-page">
+            <div class="section-heading robux-heading">
+                <span class="eyebrow">RATE NG ROBUX VIA PLUS</span>
+                <h1>Robux <span>Rates</span></h1>
+                <p>Choose your amount below. Price is in PHP, and every order is delivered fast.</p>
+            </div>
+
+            <div class="rate-grid">
+                <button class="rate-card" type="button" data-page="contacts" style="--i: 0" aria-label="Buy 77 Robux for 50 pesos">
+                    <span class="rate-gem" aria-hidden="true">
+                        <img src="assets/img/robux-logo.svg" alt="" class="rate-gem-img">
+                    </span>
+                    <span class="rate-card-amount">77 Robux</span>
+                    <span class="rate-card-price">&#8369;50</span>
+                </button>
+
+                <button class="rate-card" type="button" data-page="contacts" style="--i: 1" aria-label="Buy 100 Robux for 65 pesos">
+                    <span class="rate-gem" aria-hidden="true">
+                        <img src="assets/img/robux-logo.svg" alt="" class="rate-gem-img">
+                    </span>
+                    <span class="rate-card-amount">100 Robux</span>
+                    <span class="rate-card-price">&#8369;65</span>
+                </button>
+
+                <button class="rate-card" type="button" data-page="contacts" style="--i: 2" aria-label="Buy 200 Robux for 130 pesos">
+                    <span class="rate-gem" aria-hidden="true">
+                        <img src="assets/img/robux-logo.svg" alt="" class="rate-gem-img">
+                    </span>
+                    <span class="rate-card-amount">200 Robux</span>
+                    <span class="rate-card-price">&#8369;130</span>
+                </button>
+
+                <button class="rate-card" type="button" data-page="contacts" style="--i: 3" aria-label="Buy 300 Robux for 195 pesos">
+                    <span class="rate-gem" aria-hidden="true">
+                        <img src="assets/img/robux-logo.svg" alt="" class="rate-gem-img">
+                    </span>
+                    <span class="rate-card-amount">300 Robux</span>
+                    <span class="rate-card-price">&#8369;195</span>
+                </button>
+
+                <button class="rate-card" type="button" data-page="contacts" style="--i: 4" aria-label="Buy 400 Robux for 260 pesos">
+                    <span class="rate-gem" aria-hidden="true">
+                        <img src="assets/img/robux-logo.svg" alt="" class="rate-gem-img">
+                    </span>
+                    <span class="rate-card-amount">400 Robux</span>
+                    <span class="rate-card-price">&#8369;260</span>
+                </button>
+
+                <button class="rate-card" type="button" data-page="contacts" style="--i: 5" aria-label="Buy 500 Robux for 325 pesos">
+                    <span class="rate-gem" aria-hidden="true">
+                        <img src="assets/img/robux-logo.svg" alt="" class="rate-gem-img">
+                    </span>
+                    <span class="rate-card-amount">500 Robux</span>
+                    <span class="rate-card-price">&#8369;325</span>
+                </button>
+
+                <button class="rate-card" type="button" data-page="contacts" style="--i: 6" aria-label="Buy 600 Robux for 390 pesos">
+                    <span class="rate-gem" aria-hidden="true">
+                        <img src="assets/img/robux-logo.svg" alt="" class="rate-gem-img">
+                    </span>
+                    <span class="rate-card-amount">600 Robux</span>
+                    <span class="rate-card-price">&#8369;390</span>
+                </button>
+
+                <button class="rate-card" type="button" data-page="contacts" style="--i: 7" aria-label="Buy 700 Robux for 455 pesos">
+                    <span class="rate-gem" aria-hidden="true">
+                        <img src="assets/img/robux-logo.svg" alt="" class="rate-gem-img">
+                    </span>
+                    <span class="rate-card-amount">700 Robux</span>
+                    <span class="rate-card-price">&#8369;455</span>
+                </button>
+
+                <button class="rate-card" type="button" data-page="contacts" style="--i: 8" aria-label="Buy 800 Robux for 520 pesos">
+                    <span class="rate-gem" aria-hidden="true">
+                        <img src="assets/img/robux-logo.svg" alt="" class="rate-gem-img">
+                    </span>
+                    <span class="rate-card-amount">800 Robux</span>
+                    <span class="rate-card-price">&#8369;520</span>
+                </button>
+
+                <button class="rate-card" type="button" data-page="contacts" style="--i: 9" aria-label="Buy 1000 Robux for 650 pesos">
+                    <span class="rate-gem" aria-hidden="true">
+                        <img src="assets/img/robux-logo.svg" alt="" class="rate-gem-img">
+                    </span>
+                    <span class="rate-card-amount">1000 Robux</span>
+                    <span class="rate-card-price">&#8369;650</span>
+                </button>
+
+
+
+
+
+            </div>
+
+            <p class="robux-note">Thank you for trusting Aezelle's Shop! Rates via Roblox Plus.</p>
+        </section>
+
+        <!-- CONTACTS -->
+        <section id="contacts" class="page">
+            <div class="section-heading contact-heading">
+                <span class="eyebrow">GET IN TOUCH</span>
+                <h1>Contacts</h1>
+                <p>Have questions about an item or a Robux package? Reach out through any channel below.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <h2>Let's Connect</h2>
+                    <p>We usually reply within a day. Choose the channel that works best for you.</p>
+                    <ul class="contact-list">
+                        <li>
+                            <span class="contact-label">Email</span>
+                            <a class="contact-value" href="mailto:hello@aezelleshop.example">hello@aezelleshop.example</a>
+                        </li>
+                        <li>
+                            <span class="contact-label">Hours</span>
+                            <span class="contact-value">Mon - Sat, 10:00 - 20:00</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <article class="contact-card profile-card">
+                    <span class="profile-platform">TikTok</span>
+                    <h2>Aezelleeeee</h2>
+                    <ul class="contact-list">
+                        <li>
+                            <span class="contact-label">Profile</span>
+                            <a class="contact-value" href="https://www.tiktok.com/@aezelle.s" target="_blank" rel="noopener">@aezelle.s</a>
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="contact-card profile-card">
+                    <span class="profile-platform">Discord</span>
+                    <h2>aezelle.</h2>
+                    <ul class="contact-list">
+                        <li>
+                            <span class="contact-label">Profile</span>
+                            <a class="contact-value" href="https://discord.com/invite/NmH9UCFHkE" target="_blank" rel="noopener">@aezelle._</a>
+                        </li>
+                        <li>
+                            <span class="contact-label">Pronouns</span>
+                            <span class="contact-value">she/her</span>
+                        </li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/navigation.js?v=4"></script>
+    <script src="js/script.js?v=12"></script>
+    <script src="js/hover.js?v=4"></script>
+    <script src="js/reveal.js?v=4"></script>
+</body>
+</html>
