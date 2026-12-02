@@ -520,8 +520,48 @@ h3 {
     margin-top: 32px;
 }
 
+.hero-trust {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 28px;
+    list-style: none;
+}
+
+.hero-trust li {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 14px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.025);
+    color: var(--muted);
+    font-size: 11.5px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    transition: border-color 460ms ease, color 460ms ease;
+}
+
+.hero-trust li:hover {
+    border-color: rgba(56, 189, 248, 0.38);
+    color: var(--accent-ink);
+}
+
+.hero-trust svg {
+    width: 14px;
+    height: 14px;
+    flex: none;
+    color: var(--accent-ink);
+}
+
 .primary-btn,
 .ghost-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
     padding: 14px 28px;
     border-radius: 999px;
     font-size: 15px;
@@ -529,6 +569,13 @@ h3 {
     cursor: pointer;
     transition: background 500ms ease, color 500ms ease, border-color 500ms ease,
         transform 500ms ease, box-shadow 500ms ease;
+}
+
+.primary-btn svg,
+.ghost-btn svg {
+    width: 18px;
+    height: 18px;
+    flex: none;
 }
 
 .primary-btn {
@@ -747,7 +794,33 @@ h3 {
 }
 
 .catalog-search {
+    position: relative;
     margin-top: 4px;
+}
+
+.search-icon {
+    position: absolute;
+    top: 50%;
+    left: 14px;
+    display: inline-flex;
+    width: 16px;
+    height: 16px;
+    color: var(--muted);
+    pointer-events: none;
+    transform: translateY(-50%);
+}
+
+.search-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.catalog-search:focus-within .search-icon {
+    color: var(--accent-ink);
+}
+
+.catalog-search .search-input {
+    padding-left: 40px;
 }
 
 .search-input {
@@ -949,7 +1022,18 @@ h3 {
 }
 
 .card-image.no-image {
+    flex-direction: column;
+    gap: 10px;
     background: var(--surface-2);
+}
+
+.card-image.no-image::before {
+    content: "";
+    width: 30px;
+    height: 30px;
+    opacity: 0.6;
+    background: center / contain no-repeat
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cline x1='2' x2='22' y1='2' y2='22'/%3E%3Cpath d='M10.41 10.41a2 2 0 1 1-2.83-2.83'/%3E%3Cline x1='13.5' x2='6' y1='13.5' y2='21'/%3E%3Cline x1='18' x2='21' y1='12' y2='15'/%3E%3Cpath d='M3.59 3.59A1.99 1.99 0 0 0 3 5v14a2 2 0 0 0 2 2h14c.55 0 1.052-.22 1.41-.59'/%3E%3Cpath d='M21 15V5a2 2 0 0 0-2-2H9'/%3E%3C/svg%3E");
 }
 
 .card-image.no-image::after {
@@ -1026,6 +1110,10 @@ h3 {
 }
 
 .catalog-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
     padding: 12px 24px;
     border: 1px solid var(--line);
     border-radius: 999px;
@@ -1035,6 +1123,12 @@ h3 {
     font-weight: 600;
     cursor: pointer;
     transition: border-color 500ms ease, color 500ms ease, background 500ms ease;
+}
+
+.catalog-action svg {
+    width: 16px;
+    height: 16px;
+    flex: none;
 }
 
 .catalog-action:hover {
@@ -1692,10 +1786,21 @@ h3 {
 }
 
 .contact-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
     color: var(--muted);
     font-size: 11px;
     letter-spacing: 1px;
     text-transform: uppercase;
+}
+
+.contact-icon {
+    width: 14px;
+    height: 14px;
+    flex: none;
+    color: var(--accent-ink);
+    opacity: 0.85;
 }
 
 .contact-value {
@@ -1709,12 +1814,20 @@ a.contact-value:hover {
 }
 
 .profile-platform {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
     color: var(--accent-ink);
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 2px;
     text-transform: uppercase;
+}
+
+.platform-icon {
+    width: 16px;
+    height: 16px;
+    flex: none;
 }
 
 .profile-card h2 {
