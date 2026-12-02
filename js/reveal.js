@@ -10,6 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
         '.catalog-card',
         '.catalog-actions',
         '.contact-card',
+        '.payment-block',
         '.robux-note'
     ].join(',');
 
